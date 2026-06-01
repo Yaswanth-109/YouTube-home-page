@@ -1,0 +1,88 @@
+
+    .video-grid{
+        display:grid;
+        grid-template-columns:1fr 1fr 1fr;
+        column-gap:15px;
+        row-gap:45px;
+    }
+    @media(min-width:1000px){
+        .video-grid{
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+    @media(min-width:751px)and(max-width:999px){
+        .video-grid{
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+    }
+    }
+    @media(max-width:750px){
+        .video-grid{
+            grid-template-columns: 1fr 1fr;
+    } 
+    }
+        
+    .video-preview{
+    }
+
+    .thumbnails{
+        width:100%;
+        
+    }
+    .video-thumbnail{
+        position: relative;
+    }
+    .video-time{
+        background-color: black;
+        color:white;
+        font-size:12px;
+        width:40px;
+        padding:3px;
+        text-align: center;
+        position:absolute;
+        bottom:6px;
+        right:3px;
+        border-radius:3px;
+
+    }
+    .details_container{
+        display: grid;
+        grid-template-columns:50px 1fr;
+        margin-top:10px;
+
+    }
+    .channel-pictures{
+        vertical-align: top;
+        width: 50px;
+        cursor:pointer;
+    }
+    .video-info{
+        width: 220px;
+    }
+    .profile-picture{
+        width: 38px;
+        border-radius: 50%;
+    }
+
+    .video-title{
+    margin-top:0px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor:pointer;
+    margin-bottom: 10px;
+    }
+    @media(max-width:600px){
+        .video-title{
+            width: 150px;
+        }
+    }
+    .channel-name{
+        font-size: 14px;
+        color: gray;
+        cursor:pointer;
+        margin-bottom: 4px;
+    }
+     .view-count{
+        font-size: 14px;
+        color: gray;
+        
+    }

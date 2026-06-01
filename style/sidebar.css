@@ -1,0 +1,32 @@
+.side-bar{
+background-color:white;
+position:fixed;
+top: 45px;
+bottom:0px;
+left:0px;
+width:70px;
+cursor:pointer;
+z-index:200;
+}
+.side-position{
+    margin-top:20px;
+}
+.sidebar-link{
+    padding-top: 15px;
+padding-bottom: 15px;
+
+}
+.sidebar-link:hover{
+background-color: rgba(197, 194, 194, 0.349);
+}
+.side-icon{
+    width:25px;
+    padding-left:22px;
+    
+    
+}
+.sidebox-text{
+    text-align: center;
+    font-size: 10px;
+
+}
